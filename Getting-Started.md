@@ -4,11 +4,12 @@ The project is written for Ruby 2 (at time of writing, developed against 2.1) wi
 ## Local Development
 1. Install [Ruby 2.0](https://www.ruby-lang.org/) or newer. If you don't have a Ruby environment set up already, check out [RVM](http://rvm.io/).
 2. Install [Bundler](http://bundler.io/), `gem install bundler`.
-3. Clone our code, `git clone https://github.com/rnelson/ne_state_restaurant_inspections.git fi && cd fi`.
-4. Install dependency gems, `bundle install`
-5. Configure the site (see below).
-6. Start the server with `rackup`
-7. Visit the site at [http://localhost:9292](http://localhost:9292).
+3. Install development libraries for PostgreSQL. On Debian, `aptitude install postgresql-server-dev-all`. On OS X, [installing PostgreSQL](http://www.postgresql.org/download/macosx/) should work.
+4. Clone our code, `git clone https://github.com/rnelson/ne_state_restaurant_inspections.git fi && cd fi`.
+5. Install dependency gems, `bundle install`
+6. Configure the site (see below).
+7. Start the server with `rackup`
+8. Visit the site at [http://localhost:9292](http://localhost:9292).
 
 ## VM Development (Vagrant)
 1. Install [VirtualBox](https://www.virtualbox.org) and [Vagrant](http://www.vagrantup.com).
