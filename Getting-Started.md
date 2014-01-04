@@ -15,7 +15,7 @@ The project is written for Ruby 2 (at time of writing, developed against 2.1) wi
 2. Clone our code, `git clone https://github.com/rnelson/ne_state_restaurant_inspections.git fi`.
 3. Change directories to our Vagrant folder, `cd fi/setup/vagrant`.
 4. Build a new VM, `vagrant up`.
-5. Connect to the VM, `vagrant ssh`.
+5. Connect to the VM, `vagrant ssh`. (On first login, it will install Ruby 2.1 and Bundler for you.)
 6. Go to the source directory, `cd /src`. `/src` in the VM is mapped to the root of the git checkout, which allows you to edit the files directly on your host OS but let the guest OS do all of the hosting.
 7. Install dependency gems, `bundle install`
 8. Configure the site (see below).
