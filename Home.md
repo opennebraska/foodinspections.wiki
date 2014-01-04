@@ -1,0 +1,1 @@
+Welcome to the ne_state_restaurant_inspections wiki!
