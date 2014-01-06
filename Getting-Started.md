@@ -8,8 +8,9 @@ The project is written for Ruby 2 (at time of writing, developed against 2.1) wi
 4. Clone our code, `git clone https://github.com/rnelson/ne_state_restaurant_inspections.git fi && cd fi`.
 5. Install dependency gems, `bundle install`.
 6. Copy `config/config.yml.example` to `config/config.yml`.
-7. Start the server with `rackup`.
-8. Visit the site at [http://localhost:9292](http://localhost:9292).
+7. Set up the database (see below).
+8. Start the server with `rackup`.
+9. Visit the site at [http://localhost:9292](http://localhost:9292).
 
 ## VM Development (Vagrant)
 1. Install [VirtualBox](https://www.virtualbox.org) and [Vagrant](http://www.vagrantup.com).
